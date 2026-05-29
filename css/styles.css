@@ -1,0 +1,112 @@
+:root{
+    --blanco:#ffffff;
+    --primario:#0a8fd6;
+    --secundario:#b7e9ee;
+}
+
+html{
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+
+*, *:before, *:after{
+    box-sizing: inherit;
+}
+
+body{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--blanco);
+    margin: 0;
+}
+
+
+.header{
+    background-color:var(--primario);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 4rem;
+}
+
+.logo img{
+    width: 12rem;
+}
+
+.menu a{
+    text-decoration: none;
+    color: var(--blanco);
+    margin-left: 4rem;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.menu .activo{
+    color: var(--primario);
+}
+
+.hero{
+    background-image: url("../img/fondo_nosotros.avif");
+    background-size: cover;
+    background-position: center;
+    height: 45rem;
+
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+
+.hero h1{
+    color: var(--primario);
+    font-size: 7rem;
+    margin-top: 3rem;
+    font-weight: bold;
+}
+
+h2{
+    font-size: 4rem;
+    text-align: center;
+    color: var(--primario);
+    margin-top: 4rem;
+}
+
+.contenedor{
+    max-width: 90rem;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.footer{
+    background-color: var(--primario);
+    color: var(--blanco);
+
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    padding: 3rem;
+    margin-top: 5rem;
+}
+
+.footer-logo img{
+    width: 12rem;
+    margin-bottom: 1rem;
+}
+
+.footer-logo p{
+    line-height: 1.5;
+}
+
+main{
+
+    text-align: right;
+}
+
+
+
+h3{
+    font-size: 4rem;
+    text-align: left;
+    color: var(--primario);
+    margin-top: 4rem;
+}

@@ -1,0 +1,588 @@
+:root{
+   
+    --azul:#00e1ff;
+    --azulote:#002fff;
+    --blanco:#ffffff;
+    --negro:#000000;
+    --gris:#929697;
+    --azulito:#92f2ff;
+    --blue:#0471b5;
+}
+
+html{font-size:62.5%;
+box-sizing: border-box }
+
+*,*:before, *:after {
+    box-sizing: inherit;
+}
+ 
+body{font-family: google sans;}
+
+.filete1{
+    background-color: var(--azul);
+    width: 100%;
+    height: 12rem;
+    flex-direction: column;
+}
+  
+
+
+.barra-navegacion{
+   display: flex;
+   justify-content: space-around;
+   flex-direction: column;
+}
+
+
+
+.logo{
+    
+    width: 175px;
+    height: 120px;
+background-image: url(/img/logo.png);
+ background-size: cover;
+    background-position: center;
+}
+.menu{
+    font-size: 3rem;
+   padding: 4rem;
+}
+
+.menu a{
+    color: var(--blanco);
+    font-size: 2.5rem;
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+@media(min-width:768px){
+    .boton {
+        width: 20rem;
+    }
+}
+
+@media(min-width:768px){
+    .rejilla{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 2rem;
+
+    }
+}
+
+.menu  a:hover{
+    color: var(--azulote);
+}
+
+.hero{
+    background-image: url(/img/img1.jpeg);
+    background-position: center;
+    background-size:cover;
+    height: 70rem;
+}
+
+.contenido-hero{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    text-align: center;
+    gap: 6rem;
+    padding-right: 8rem;
+}
+
+.text1{
+    font-size: 4.6rem;
+    color: var(--azul);
+    font-weight:bolder;
+}
+
+.text2{
+    font-size: 5rem;
+    color: var(--blanco);
+    font-weight: bold;
+}
+
+
+
+.boton a{
+    background-color: #27B7F5;
+    color: var(--blanco);
+    padding: 1.5rem 4rem;
+    text-decoration: none;
+    border-radius: 5rem;
+    font-size: 3rem;
+}
+
+.boton a:hover{
+    color: var(--azulote);
+}
+
+.text3{
+    font-size: 4.3rem;
+    color: var(--azulrey);
+    font-weight: bolder;
+}
+
+.text4{
+    font-size: 8.5rem;
+    color: var(--azul);
+    font-weight: bold;
+    text-align: center;
+}
+
+.fondo-promociones{
+    background-image: url(/img/main1.jpg);
+    background-position: center;
+    background-size:cover;
+    height: 80rem;
+    width: 100%;
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    position: relative;
+}
+
+.promo-tijeras,
+.promo-colores,
+.promo-hojas{
+    display: flex;
+    align-items: center;
+
+    gap: 4rem;
+}
+
+.texto-tijeras h2,
+.texto-colores h2,
+.texto-hojas h2{
+    color: white;
+   border-radius: 1rem;
+
+    background-size: cover;
+    background-position: center;
+    font-size: 4rem;
+    font-weight: bold;
+    width:fit-content;
+}
+
+.img-tijeras{
+    width: 20rem;
+    height: 15rem;
+    background-image: url("/img/promo1.jpg");
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.img-colores{
+    width: 25rem;
+    height: 15rem;
+    background-image: url("/img/promo2.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.img-hojas{
+    width: 20rem;
+    height: 15rem;
+    background-image: url("/img/promo3.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.pie-pagina{
+    background: #168dc7;
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    padding: 5rem;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.pie-logo,
+.pie-ubicacion,
+.pie-servicios,
+.pie-nosotros{
+    width: 25rem;
+    text-align: center;
+}
+
+.pie-ubicacion h2,
+.pie-servicios h2,
+.pie-nosotros h2{
+    font-size: 3.5rem;
+    margin-bottom: 2rem;
+}
+
+.pie-logo p,
+.pie-ubicacion p,
+.pie-servicios p,
+.pie-nosotros p{
+    font-size: 2rem;
+    line-height: 3rem;
+}
+
+.logo-pie{
+    width: 18rem;
+    height: 18rem;
+    margin: auto;
+    margin-bottom: 2rem;
+    background-image: url("/img/logo.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+@media(min-width:768px){
+    .barra-navegacion{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+    
+
+.enviar a{
+    background-color: var(--azul);
+    color: var(--blanco);
+     padding: 1.5rem 4rem;
+    text-decoration: none;
+    border-radius: 5rem;
+    font-size: 3rem;
+}
+
+.enviar :hover{
+    color: var(--azulote);
+}
+
+.titulo-2 h1,h2{
+    text-align: center;
+    margin-top: 3rem;
+}
+
+h1{
+    font-size:5rem ;
+    color: var(--azulito);
+    padding: 0%;
+    text-align: center;
+    font-weight: bolder;
+    text-transform: uppercase;
+}
+
+h2{
+    font-size: 3rem;
+    color: var(--azulote);
+    padding: 0%;
+    font-weight: bold;
+    text-align: center;
+}
+
+.titulo-2{
+    margin-bottom: 3rem;
+}
+
+
+
+.img-contacto{
+    background-image: url(/img/contactanos.jpg);
+    background-size: cover;
+    background-position: center;
+
+    width: 100%;
+    height: 25rem;
+
+    margin-top: 0;
+    margin-bottom: 5rem;
+
+    border-radius: 0 0 2rem 2rem;
+}
+
+
+.contenedor{
+    max-width: 80rem;
+    margin: auto;
+}
+
+.formulario{
+    background: var(--azulito);
+    padding: 1.8rem;
+    border-radius: 1rem;
+
+    
+}
+
+fieldset{ border: none;}
+
+.formularios{
+    border: none;
+}
+
+.formularios legend{
+    font-size: 2.3rem;
+    font-weight: bold;
+    text-align: center;
+    color: var(--blanco);
+    margin-bottom: 2rem;
+}
+
+label{
+    font-size: 2rem;
+    color: var(--negro);
+    margin-bottom: 2rem;
+}
+
+.contenedor-campos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 3rem;
+}
+
+.campo{
+    margin-bottom: 2rem;
+}
+
+.text-end{
+    width: 100%;
+    border: none;
+    padding: 1.5rem;
+    border-radius: .5rem;
+}
+
+.boton a{
+    border-radius: 1rem;
+    padding: 1.5rem;
+    width: 10rem;
+}
+
+
+
+.filete-2{
+    background-color: var(--azul);
+    width: 100%;
+    height: 20rem;
+}
+
+.logo{
+    
+    width: 175px;
+    height: 120px;
+background-image: url(/img/logo.png);
+   background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0 auto;
+    
+
+}
+
+.gracias-1 h1{
+    font-size: 5rem;
+    color: var(--azul);
+    font-weight: bolder;
+    text-align: center;
+    padding: .5rem;
+}
+
+.gracias-2 h2{
+font-size: 5rem;
+    color: var(--azulito);
+    font-weight: bolder;
+    text-align: center;
+    padding: .2rem;
+
+}
+
+.text-one{
+    font-size: 1.9rem;
+    font-weight: bold;
+    color: var(--azulote);
+    text-align: center;
+
+}
+
+.boton-regresar{
+    text-align: center;
+    padding-top: 4rem;
+}
+
+.boton-regresar a{
+    background-color: #27B7F5;
+    color: var(--blanco);
+    padding: 1.5rem 4rem;
+    text-decoration: none;
+    border-radius: 5rem;
+    font-size: 3rem;
+}
+
+.boton-regresar a:hover{
+    color: var(--azulote);
+}
+
+
+carrito
+
+.seccion-galeria{
+    width: 90%;
+    margin: 5rem auto;
+}
+
+.titulo-galeria{
+    text-align: center;
+    font-size: 6rem;
+    margin-bottom: 1rem;
+color: var(--azul);}
+
+.texto-galeria{
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 4rem;
+    color: var(--azulito);
+}
+
+.contenedor-imagenes-galeria{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr  1fr 1fr;
+    gap: 3rem;
+}
+
+.producto-galeria{
+    background-color: white;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+
+.imagen-producto{
+    height: 25rem;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+ .imagen-producto{
+    height: 35rem;
+}
+
+.nombre-producto{
+    text-align: center;
+    font-size: 2.4rem;
+    margin: 1.5rem 0 .5rem 0;
+    color: var(--azul);
+}
+
+.precio-producto{
+    text-align: center;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+    color: var(--azulote);
+}
+
+.imagen-cuadernos{
+    background-image: url(/img/galeria1.jpg);
+}
+
+.imagen-plumas{
+    background-image: url(/img/galeria2.jpg);
+}
+
+.imagen-colores{
+    background-image: url(/img/galeria3.jpg);
+}
+
+.imagen-cartulinas{
+    background-image: url(/img/galeria4.jpg);
+}
+
+.imagen-tijeras{
+    background-image: url(/img/galeria5.jpg);
+}
+
+.imagen-pegamento{
+    background-image: url(/img/galeria2.jpg);
+}
+
+
+
+
+.hero-nosotros{
+    background-image: url(/img/nosotros1.jpg);
+    background-position: center;
+    background-size:cover;
+    height: 70rem;
+}
+
+.nuestra-his h2{
+    font-size: 5rem;
+    text-align: center;
+    color: var(--azulito);
+}
+
+.cometa h2 { font-size: 3.4rem;
+    text-align: center;
+    color: var(--azulote);
+
+}
+
+.parrafo-noso{
+    font-size: 1.8rem;
+    text-align: justify;
+    color: var(--blue);
+}
+
+.cometa p{
+    font-size: 1.8rem;
+    text-align: justify;
+    color: var(--blue);
+}
+
+.don{
+    width: 100%;
+    padding: 8rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-don{
+    text-align: center;
+}
+
+.don{
+    width: 100%;
+    padding: 8rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor-don{
+    text-align: center;
+}
+
+.imagen-don{
+    width: 30rem;
+    height: 50rem;
+
+    background-image: url(/img/foto_dueño.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0 auto;
+}
+
+.contenedor-don h2{
+    font-size: 4rem;
+    margin-top: 2rem;
+    color:var(--blue)
+}
+
+.contenedor-don p{
+    font-size: 2rem;
+    color:var(--gris)
+    margin-top: 1rem;
+}
